@@ -13,7 +13,7 @@ A quick guide to help new contributors get started.
 * Visual Studio 2017 or Later
 
 ## Epic Games Launcher
-The Open Tournament project is built using 4.23 (or later) versions of Unreal Engine 4. Please ensure that you have the correct engine version installed.
+The Open Tournament project is built using the 4.25 version of Unreal Engine 4. Please ensure that you have the correct engine version installed.
 * The correct engine version can be determined by looking at the OpenTournament.uproject from within a text editor. Find the line which says "EngineAssociation" and note the numerical value associated with it.
 * The correct Unreal Engine version can be installed through the Epic Games Launcher. On the sidebar, select "Unreal Engine" then select the "Library" tab at the top. Select the "+" button next to Engine Versions and set it to the appropriate Engine version.
 
