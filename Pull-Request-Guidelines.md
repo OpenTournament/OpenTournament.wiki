@@ -14,9 +14,15 @@ Open Tournament is a project that involves many disciplines and many different k
 
 ## Pull Requests with Text-Diffable Content
 
+* Follow our Coding Standard, if applicable
+* Ensure your work is commented to the best of your ability.
+* Remove any temporary, work-in-progress, or graveyarded changes
+* If the changes made are to a text-like format, or are simply value changes, then describe the change in the format, *SomeVariable* **PriorValue** -> **NewValue**
+
 ## Pull Requests with Non-Text-Diffable Content
 
----
+The vast majority of Unreal Engine 4 content cannot be easily compared. This poses a problem for Pull Requests.  
+Below is an attempt to elaborate types of non-text-diffable content. If you don't see the asset type in question here, please ask on Discord for guidance **and then** update this wiki page as needed.
 
 #### 2D Artwork Source File (Bitmaps, JPG, PNG, PSD, and other)
 
