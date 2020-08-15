@@ -50,3 +50,4 @@ Below is an attempt to elaborate types of non-text-diffable content. If you don'
 #### Maps
 
 * Include screenshots for changes to levels
+* Include the *_BuiltData file associated with your .umap asset
