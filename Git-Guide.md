@@ -4,13 +4,32 @@ One of the most common challenges Developers face is interacting with Git (or Gi
 
 ## Getting Started
 
+### Create a GitHub Account
+
+Text
+
+### Create a GitHub Fork
+
+#### What is a GitHub Fork?
+
+Text
+
+
+
+### Create a Git Branch
+
+Text
+
+### Create a GitHub Pull Request
+
 Text
 
 ## Common Actions
 
-Text
-* How do I update my Fork of Open Tournament?
+### How do I update my Fork of Open Tournament?
 
 ## Uncommon Actions
 
-Text
+### How do I merge LFS-managed LFS Files (e.g. .uassets)?
+
+Merging 
