@@ -32,4 +32,9 @@ Text
 
 ### How do I merge LFS-managed LFS Files (e.g. .uassets)?
 
-Merging 
+Resolving merge conflicts between LFS-managed files only resolves the conflicts in the pointers to those files. In order to successfully merge the LFS-managed files, it is required to check out the file from the desired branch (involved in the merge conflict). This can be done using the command:
+
+`git checkout <branch>-- Path/To/UAsset.uasset`
+
+Once this is completed the file may need to be staged.
+For complex merges that don't involve simply taking one branch wholesale, further changes may need to be made, staged, and committed.
