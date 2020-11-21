@@ -9,6 +9,7 @@ Text
 ## Common Actions
 
 Text
+* How do I update my Fork of Open Tournament?
 
 ## Uncommon Actions
 
