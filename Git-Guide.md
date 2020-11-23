@@ -34,7 +34,7 @@ Text
 
 When merging binary assets (.uassets) it may be necessary to do this. Here's how:
 
-`git fetch upstream pull/168/head:PR`
+`git fetch <Repository e.g. origin or upstream> pull/168/head:<NewLocalBranchName>`
 
 ### How do I merge LFS-managed LFS Files (e.g. .uassets)?
 
