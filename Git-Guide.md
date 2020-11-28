@@ -28,6 +28,15 @@ Text
 
 ### How do I update my Fork of Open Tournament?
 
+If you have created a GitHub fork of the Open Tournament repository, and the Open Tournament repository is subsequently updated, you will want to update your fork with the latest official updates.
+
+Here is a simple guide to doing so.
+
+1. Change to your local repository's `master` branch.
+2. Pull the latest from the Upstream (aka Official) repository. To do so, open a Git commandline and execute the command `git fetch upstream master`
+3. Your local repository will now retrieve the latest version of the official OT `master` branch.
+4. To update your fork, you should now `push` the updates. On Git commandline execute the command `git push remote master`
+
 ## Uncommon Actions
 
 ### How do I fetch a PR Branch into a Local Branch?
