@@ -1,6 +1,6 @@
 # Heading
 
-<table>
+<table width="100%">
 <tr>
 <td>
 Text
@@ -10,3 +10,15 @@ Text 2
 </td>
 </tr>
 </table>
+
+## Sub Heading
+
+Text here
+
+### Tri Heading
+
+Some subtext
+
+## Sub Heading
+
+More text
