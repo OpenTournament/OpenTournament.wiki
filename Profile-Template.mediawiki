@@ -1,6 +1,6 @@
 # Heading
 
-{| style="width: 50%;"
+{| style="width: 50px;"
 | colspan="2" | This column width is 50% of the screen width
 |-
 | style="width: 30%"| '''This column is 30% counted from 85% of the screen width'''
