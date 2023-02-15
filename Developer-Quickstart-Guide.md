@@ -2,11 +2,6 @@ A quick guide to help new contributors get started.
 
 ----
 
-## Table of Contents
-[[_TOC_]]
-
-----
-
 ## What You Need to Get Started
 * Epic Games Launcher
 * Git Client
