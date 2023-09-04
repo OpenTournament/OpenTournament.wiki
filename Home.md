@@ -3,11 +3,6 @@ Welcome to the Open Tournament Project Wiki!
 
 ----
 
-## Table of Contents
-[[_TOC_]]
-
-----
-
 ## What is Open Tournament?
 The Open Tournament project is an attempt to create a spiritual successor to the Unreal Tournament series of games. The core objective of this project is to create an action-oriented First Person Shooter that appeals to existing fans while also drawing in new players.
 
