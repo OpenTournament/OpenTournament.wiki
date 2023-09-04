@@ -87,10 +87,12 @@ We have a publicly-available Trello visible [here](https://trello.com/b/RviM3J39
 ### Media
 
 * [Official Website](https://www.opentournamentgame.com/)
+* [YouTube](https://www.youtube.com/channel/UCf91LpKprkBeGX-cH8GxjCA)
+* [Odysee](https://odysee.com/@OpenTournament:e)
 * [Reddit](https://www.reddit.com/r/opentournament/)
 * [Twitter/X](https://nitter.net/open_tournament)
 * [Discord](https://discord.gg/jxRrDbu)
-* [Element](https://matrix.to/#/#open-tournament:matrix.org)
+* [Matrix](https://matrix.to/#/#open-tournament:matrix.org)
 
 ### Game Builds
 Currently our development process creates builds on a weekly basis. We have two scheduled weekly builds:
