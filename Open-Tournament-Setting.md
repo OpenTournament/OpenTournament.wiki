@@ -2,11 +2,6 @@ Open Tournament Setting Bible
 
 ----
 
-## Table of Contents
-[[_TOC_]]
-
-----
-
 ## Introduction
 High level overview.
 
