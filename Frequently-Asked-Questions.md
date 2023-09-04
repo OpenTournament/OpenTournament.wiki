@@ -36,7 +36,7 @@ Open Tournament will have game rules for these behaviors. Due to the community-d
 #### Will Open Tournament have new weapons?
 We would like to. Our first objective is to ensure we're able to fulfill the required core weapons. Beyond that we can explore new functionality and concepts.
 
-#### Can I play as <Popular Unreal Tournament Character>?
+#### Can I play as %Popular Unreal Tournament Character%?
 No. Unreal Tournament IP is not present in Open Tournament. It has its own unique roster of characters.
 
 ## Technical
