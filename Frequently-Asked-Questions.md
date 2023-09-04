@@ -2,12 +2,7 @@ Answers to some frequently asked questions about Open Tournament
 
 ----
 
-## Table of Contents
-[[_TOC_]]
-
-----
-
-### Player Frequently Asked Questions
+## Player Frequently Asked Questions
 
 ### What is Open Tournament?
 The Open Tournament project is an attempt to create a spiritual successor to the Unreal Tournament series of games. The core objective of this project is to create an action-oriented First Person Shooter that appeals to existing fans while also drawing in new players.
@@ -27,7 +22,7 @@ Assuming a decision is made to change the project name, we may utilize the Open 
 ### When will it be released?
 Impossible to estimate. Follow our activity on Discord, Trello, and forthcoming social media pages for more information.
 
-### Design
+## Design
 
 #### Is Open Tournament intended to be a successor to Unreal Tournament 99, Unreal Tournament 2004, Unreal Tournament 3, or Unreal Tournament 4?
 Yes. With the exception of Unreal Tournament 4, Open Tournament currently supports movement options that are capable of replicating the movement properties present in any earlier Unreal Tournament game. We've been careful to use a consistent scaling value and precise numerical values to replicate the nuances of behavior between the games. These may be the game defaults or part of optional rulesets.
@@ -44,7 +39,7 @@ We would like to. Our first objective is to ensure we're able to fulfill the req
 #### Can I play as Mr. Crow?
 No. Unreal Tournament IP is not present in Open Tournament. It has its own unique roster of characters.
 
-### Technical
+## Technical
 
 #### What platforms will Open Tournament appear on?
 Windows PCs, as well as potentially Mac & Linux operating systems.
