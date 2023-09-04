@@ -25,18 +25,18 @@ Impossible to estimate. Follow our activity on Discord, Trello, and forthcoming 
 ## Design
 
 #### Is Open Tournament intended to be a successor to Unreal Tournament 99, Unreal Tournament 2004, Unreal Tournament 3, or Unreal Tournament 4?
-Yes. With the exception of Unreal Tournament 4, Open Tournament currently supports movement options that are capable of replicating the movement properties present in any earlier Unreal Tournament game. We've been careful to use a consistent scaling value and precise numerical values to replicate the nuances of behavior between the games. These may be the game defaults or part of optional rulesets.
+Yes. Open Tournament currently supports movement options that are capable of replicating the movement properties present in earlier Unreal Tournament game. We've been careful to use a consistent scaling value and precise numerical values to replicate the nuances of behavior between the games. These may be the game defaults or part of optional rulesets. The key to Open Tournament is modularity, allowing users to customize their experience.
 
 #### Will this game have Shock Rifles?
-The Shock Rifle is a proprietary term used by Epic Games. We cannot use the terminology, but a weapon with functionality that explores this important mechanic will be present in Open Tournament.
+The Shock Rifle is a proprietary term used by Epic Games. We cannot use the terminology, but a weapon with functionality that explores this important mechanic is already present in Open Tournament.
 
 #### Will this game have Double Jump or Dodge Jump?
-Open Tournament will have optional game rules to enable these behaviors. Due to the community-driven nature of our development process, we would like to showcase the most popular game rules & modes that players are using.
+Open Tournament will have game rules for these behaviors. Due to the community-driven nature of our development process, we would like to showcase the most popular game rules & modes that players are using. We will establish a basic standard movement system based on what is most successful, but communities can define and use their own rulesets.
 
 #### Will Open Tournament have new weapons?
 We would like to. Our first objective is to ensure we're able to fulfill the required core weapons. Beyond that we can explore new functionality and concepts.
 
-#### Can I play as Mr. Crow?
+#### Can I play as <Popular Unreal Tournament Character>?
 No. Unreal Tournament IP is not present in Open Tournament. It has its own unique roster of characters.
 
 ## Technical
