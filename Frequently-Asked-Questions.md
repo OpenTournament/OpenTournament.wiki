@@ -16,16 +16,17 @@ Open Tournament is our internal development name for this project. It communicat
 #### Will this project always be called Open Tournament?
 We have had several discussions already about what we should market this project as ultimately. Most game projects are internally known by a different title than their release title. For example, Blizzard's Project Titan eventually became Overwatch.
 
-At the early stages of development it is more important for us to immediately communicate the intended link between Open Tournament and Unreal Tournament than it is to brand ourselves uniquely. If this project undergoes a name change it will be at a much later stage of development, based on decisions of developers, and will be communicated well in advance to our players, developers, and relevant media.
+At the early stages of development it is more important for us to immediately communicate the intended spiritual-link between Open Tournament and Unreal Tournament than it is to brand ourselves. If this project undergoes a name change it will be at a much later stage of development, based on decisions of developers, and will be communicated well in advance to our players, developers, and relevant media.
 Assuming a decision is made to change the project name, we may utilize the Open Tournament moniker as a subtitle.
 
 ### When will it be released?
-Impossible to estimate. Follow our activity on Discord, Trello, and forthcoming social media pages for more information.
+Impossible to estimate. Follow our activity here on GitHub, Discord, and social media pages for more information.
 
 ## Design
 
 #### Is Open Tournament intended to be a successor to Unreal Tournament 99, Unreal Tournament 2004, Unreal Tournament 3, or Unreal Tournament 4?
-Yes. Open Tournament currently supports movement options that are capable of replicating the movement properties present in earlier Unreal Tournament game. We've been careful to use a consistent scaling value and precise numerical values to replicate the nuances of behavior between the games. These may be the game defaults or part of optional rulesets. The key to Open Tournament is modularity, allowing users to customize their experience.
+
+Yes. Open Tournament currently supports gameplay options that are capable of replicating the properties present in earlier Unreal Tournament games, and more. We've been careful to use a consistent scaling value and precise numerical values to replicate the nuances of behavior between the games. These may be the game defaults or part of optional rulesets. The key to Open Tournament is modularity, allowing users to customize their experience.
 
 #### Will this game have Shock Rifles?
 The Shock Rifle is a proprietary term used by Epic Games. We cannot use the terminology, but a weapon with functionality that explores this important mechanic is already present in Open Tournament.
