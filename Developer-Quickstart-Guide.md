@@ -17,11 +17,19 @@ Before you can run Open Tournament you will need to install the correct version 
 
 #### Verify Open Tournament's Engine Version
 * Open the OpenTournament.uproject file in a text editor (e.g., Notepad or Notepad++).
-* * Find the line which says "EngineAssociation" and note the numerical value associated with it.
-* * *Info Note*: At some points in development, the engine version may vary between different Git branches. Most developers should not need to worry about this, but it is possible you may want to have more than one Engine version installed if it occurs.
+  * Find the line which says "EngineAssociation" and note the numerical value associated with it.
+  * *Info Note*: At some points in development, the engine version may vary between different Git branches. Most developers should not need to worry about this, but it is possible you may want to have more than one Engine version installed if it occurs.
 
 #### Install Unreal Engine Version
-* The correct Unreal Engine version can be installed through the Epic Games Launcher. On the sidebar, select "Unreal Engine" then select the "Library" tab at the top. Select the "+" button next to Engine Versions and set it to the appropriate Engine version.
+Once you know which version of Unreal to install, you will want to open the Epic Games Launcher.
+
+* Select **Unreal Engine** tab on the Left sidebar
+* Select the **Library** tab at the top bar.
+* Select the **"+"** button next to Engine Versions and set it to the appropriate Engine version.
+* **Install** Unreal Engine
+   * Additional Installation Options
+   * *Optional* Started Content
+   * *Optional* Templates & Feature Packs
 
 ### GitHub Account
 
