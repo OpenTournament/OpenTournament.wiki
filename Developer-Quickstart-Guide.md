@@ -1,5 +1,3 @@
-# Open Tournament Developer Quickstart Guide
-
 Welcome to the **Open Tournament** Developer Quickstart Guide! This guide is designed to help new contributors get started with developing for Open Tournament. Please refer to any subpages for more detailed instructions for particular roles. 
 
 ---
@@ -33,23 +31,24 @@ To work with Open Tournament, follow these steps:
 
 2. **Clone the Repository**:
    - In your GitHub Desktop, select "File" -> "Clone Repository".
-   - Enter the URL of your forked repository.
-     - e.g. `https://github.com/<Username>/OpenTournament.git`
+   - On the **GitHub.com** tab and find and **select** `<YourUsername>/OpenTournament`
    - Choose a local path for the repository to be saved and click **Clone**.
 
-3. **Set Up the Repository**:
-   - Ensure that the remote repository is fully downloaded and set up on your machine.
-
+3. **Download**:
+   - Wait until the repository is fully downloaded to the specified path on your machine.
 
 ## Unreal Engine
 
-The Open Tournament project is built using Unreal Engine. It is recommended that you install Unreal Engine via the [Epic Games Launcher](https://store.epicgames.com/en-US/download).
+The Open Tournament project is built using Unreal Engine. In order to run Open Tournament you must have a copy of Unreal Engine on your local computer.
+It is recommended that you install Unreal Engine via the [Epic Games Launcher](https://store.epicgames.com/en-US/download).
 
 ### Installing Unreal Engine
 
-Before you can run Open Tournament, you need to install the correct version of Unreal Engine.
+Before you can run Open Tournament, you need to install the correct version of Unreal Engine. This step assumes you have already completed the previous steps and set up a local Open Tournament repository.
 
 #### Verify Open Tournament's Engine Version
+
+Within your Open Tournament repository, you will find a project called `OpenTournament.uproject`.
 
 1. Open the `OpenTournament.uproject` file in a text editor (e.g., Notepad or Notepad++).
 2. Find the line with `"EngineAssociation"` and note the numerical value associated with it (e.g., `5.4`).
