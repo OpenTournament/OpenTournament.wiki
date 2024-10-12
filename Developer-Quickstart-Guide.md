@@ -1,4 +1,6 @@
-Welcome to the **Open Tournament** Developer Quickstart Guide! This guide is designed to help new contributors get started with developing for Open Tournament. Please refer to any subpages for more detailed instructions for particular roles. 
+Welcome to the **Open Tournament** Developer Quickstart Guide! This guide is designed to help new contributors get started with developing for Open Tournament. Please refer to any subpages for more detailed instructions for particular roles.
+
+* [[C++ Developer Quickstart Guide]]
 
 ---
 
