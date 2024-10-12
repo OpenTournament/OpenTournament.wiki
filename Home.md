@@ -58,7 +58,6 @@ Discord is one of our primary communication tools. Team members should be on our
 ### Media
 
 * [Official Website](https://opentournamentgame.com/)
-* [Discord](https://discord.gg/Rw8evNT)
 * [LinkTree](https://www.linktr.ee/opentournamentgame)
 * [YouTube](https://www.youtube.com/@opentournament)
 * [Odysee](https://odysee.com/@OpenTournament:e)
