@@ -1,16 +1,31 @@
-A quick guide to help new contributors get started.
+A quick guide to help new contributors get started as developers for **Open Tournament**. See any subpages for This page assumes a developer working within Unreal Engine directly, but many roles may not need to interface directly with Unreal Engine.
 
 ----
 
 ## What You Need to Get Started
-* Epic Games Launcher
-* Git Client
-* Visual Studio 2017 or Later
+* Unreal Engine
+* GitHub Account
+* Git Client - [GitHub Desktop](https://desktop.github.com/download/) is recommended
 
-## Epic Games Launcher
-The Open Tournament project is built using the 4.25 version of Unreal Engine 4. Please ensure that you have the correct engine version installed.
-* The correct engine version can be determined by looking at the OpenTournament.uproject from within a text editor. Find the line which says "EngineAssociation" and note the numerical value associated with it.
+
+## Unreal Engine
+The Open Tournament project is built using Unreal Engine. It is recommended that you install Unreal Engine via the [Epic Games Launcher](https://store.epicgames.com/en-US/download).
+
+### Installing Unreal Engine
+
+Before you can run Open Tournament you will need to install the correct version of Unreal Engine.
+
+#### Verify Open Tournament's Engine Version
+* Open the OpenTournament.uproject file in a text editor (e.g., Notepad or Notepad++).
+* * Find the line which says "EngineAssociation" and note the numerical value associated with it.
+* * *Info Note*: At some points in development, the engine version may vary between different Git branches. Most developers should not need to worry about this, but it is possible you may want to have more than one Engine version installed if it occurs.
+
+#### Install Unreal Engine Version
 * The correct Unreal Engine version can be installed through the Epic Games Launcher. On the sidebar, select "Unreal Engine" then select the "Library" tab at the top. Select the "+" button next to Engine Versions and set it to the appropriate Engine version.
+
+### GitHub Account
+
+If you're reading this there's a good chance you already have a GitHub account, but if you don't then create an account on GitHub! 
 
 ## Git Client
 * Git is a version control system utilized by the Open Tournament project. The Git tool can be interfaced through using the command line, or using graphical frontends such as GitKraken or Sourcetree
