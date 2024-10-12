@@ -1,6 +1,6 @@
 Welcome to the **Open Tournament** Developer Quickstart Guide! This guide is designed to help new contributors get started with developing for Open Tournament. Please refer to any subpages for more detailed instructions for particular roles.
 
-* [[Engineering Developer Quickstart Guide]] - For C++ Engineers looking to work directly with Open Tournament
+* [[Engineering Developer Quickstart Guide]] - For C++ Engineers
 
 ---
 
