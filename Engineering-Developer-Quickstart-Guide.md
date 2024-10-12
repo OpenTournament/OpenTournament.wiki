@@ -1,6 +1,6 @@
 Welcome to the Unreal Engine 5 C++ Developer Quickstart Guide! This guide provides an overview for **Windows-based** C++ developers looking to work on Open Tournament. It will cover the essential tools and steps necessary to get you up and running quickly.
 
-**Note**: This guide assumes that you have already reviewed and completed the [Developer Quickstart Guide].
+**Note**: This guide assumes that you have already reviewed and completed the [[Developer Quickstart Guide]].
 
 ---
 
