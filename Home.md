@@ -19,9 +19,9 @@ The Open Tournament project is an attempt to create a spiritual successor to the
 
 #### Required Unreal Engine Content Packs
 * First Person CPP (FPS Shooter Template)
-* * Can be downloaded from Epic Games Launcher
+  * Can be downloaded from Epic Games Launcher
 * Starter Content
-* * Can be downloaded from Epic Games Launcher
+  * Can be downloaded from Epic Games Launcher
 
 #### Policy Concerning Unreal Engine Content Packs
 Please **do not** upload content from Unreal Engine content packs directly to the repository in the content pack path. Content submissions violating this rule will not be approved.
@@ -50,7 +50,7 @@ Content/BigNiagaraBundle/*
 * Open Tournament may enforce some rules about asset naming, coding style, or other aspects of our development process via automated tools. If any of these tools are causing a problem for you, or you would like to suggest improvements to these tools, please raise the issue immediately via GitHub, Discord, or other communication method.
 
 ### GitHub
-GitHub is our primary version control system. Our self-hosted instance on [gl.unrealprime.com](https://gl.unrealprime.com) is also the main hub for issue-tracking and our project wiki.
+GitHub is our primary version control system. GitHub is also the main hub for [issue-tracking](https://github.com/OpenTournament/OpenTournament/issues) and our [project wiki](https://github.com/OpenTournament/OpenTournament/wiki).
 
 ### Discord
 Discord is one of our primary communication tools. Team members should be on our Discord. [Join Discord Here](https://discord.gg/jxRrDbu).
