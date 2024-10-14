@@ -76,6 +76,15 @@ If everything has been set up correctly, you can now run Open Tournament by doub
 
 If something went wrong at any stage of this process, it's recommended that you ask for help in our [Discord](https://discord.gg/Rw8evNT).
 
+## Next Steps
+
+If everything went successfully, you are now set up to develop content for Open Tournament! Here are some suggestions for how to get started.
+
+- [[Developer Quickstart - Finding Tasking]]
+- [[Developer Quickstart - Starting a Task]]
+- [[Developer Quickstart - Submitting Finished Work]]
+
+----
 
 ### Additional Resources
 
