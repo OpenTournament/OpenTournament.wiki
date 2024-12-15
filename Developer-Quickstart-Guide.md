@@ -44,7 +44,11 @@ https://github.com/user-attachments/assets/d7f48511-7455-4438-9b40-1cf255d5e0a9
 
 3. **Download**:
    - Wait until the repository is fully downloaded to the specified path on your machine
+   - Be sure to initialize with Git LFS
    - We will now move on to installing the Unreal Engine version needed to run Open Tournament
+
+![image](https://github.com/user-attachments/assets/4c3b2aa1-8d13-4ba9-b2ca-9d47a3752610)
+
 
 ## Unreal Engine
 
@@ -75,9 +79,10 @@ Once you know which version of Unreal Engine to install:
 5. Click **Install** Unreal Engine.
    - Consider installing additional options like Starter Content, Templates, Plugins, and Feature Packs as needed.
 
-You should see a screen like this:
-![image](https://github.com/user-attachments/assets/e7f2a563-cd38-4e54-a256-2a0c3f597ea4)
-**Note**: The Unreal Engine versions depicted in this screenshot are for illustration only, and might not represent the current required engine version
+
+https://github.com/user-attachments/assets/068b8ffd-af00-4071-9fbc-684365cbe58c
+
+**Note**: The Unreal Engine versions depicted in this video are for illustration only, and might not represent the current required engine version
 
 ## Running Open Tournament
 
