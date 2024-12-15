@@ -22,6 +22,7 @@ If you don’t already have a GitHub account, create one at [GitHub](https://git
 
 Git is the version control system used by the Open Tournament project. We recommend using **GitHub Desktop** for ease-of-use.
 
+- [Download GitHub Desktop](https://desktop.github.com/download/)
 - [Installing GitHub Desktop](https://docs.github.com/en/desktop/installing-and-authenticating-to-github-desktop/setting-up-github-desktop)
 
 ## Open Tournament Repository
@@ -29,7 +30,7 @@ Git is the version control system used by the Open Tournament project. We recomm
 To work with Open Tournament, follow these steps:
 
 1. **Fork the Repository**: 
-   - Navigate to the Open Tournament repository on GitHub, `https://github.com/OpenTournament/OpenTournament`
+   - Navigate to the [Open Tournament](https://github.com/OpenTournament/OpenTournament) repository on GitHub: https://github.com/OpenTournament/OpenTournament
    - Click the **Fork** button in the upper-right corner of the repository page to create your own copy.
 
 https://github.com/user-attachments/assets/35e10561-4fca-4b4c-9650-15925c1739ba
@@ -37,10 +38,13 @@ https://github.com/user-attachments/assets/35e10561-4fca-4b4c-9650-15925c1739ba
 2. **Clone the Repository**:
    - In your GitHub Desktop, select "File" -> "Clone Repository".
    - On the **GitHub.com** tab and find and **select** `<YourUsername>/OpenTournament`
-   - Choose a local path for the repository to be saved and click **Clone**.
+   - Choose a local path for the repository to be saved and click **Clone**
+
+https://github.com/user-attachments/assets/d7f48511-7455-4438-9b40-1cf255d5e0a9
 
 3. **Download**:
-   - Wait until the repository is fully downloaded to the specified path on your machine.
+   - Wait until the repository is fully downloaded to the specified path on your machine
+   - We will now move on to installing the Unreal Engine version needed to run Open Tournament
 
 ## Unreal Engine
 
