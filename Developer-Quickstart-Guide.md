@@ -29,8 +29,10 @@ Git is the version control system used by the Open Tournament project. We recomm
 To work with Open Tournament, follow these steps:
 
 1. **Fork the Repository**: 
-   - Navigate to the Open Tournament repository on GitHub.
+   - Navigate to the Open Tournament repository on GitHub, `https://github.com/OpenTournament/OpenTournament`
    - Click the **Fork** button in the upper-right corner of the repository page to create your own copy.
+
+https://github.com/user-attachments/assets/35e10561-4fca-4b4c-9650-15925c1739ba
 
 2. **Clone the Repository**:
    - In your GitHub Desktop, select "File" -> "Clone Repository".
