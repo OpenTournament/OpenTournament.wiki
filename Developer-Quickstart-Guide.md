@@ -79,7 +79,6 @@ Once you know which version of Unreal Engine to install:
 5. Click **Install** Unreal Engine.
    - Consider installing additional options like Starter Content, Templates, Plugins, and Feature Packs as needed.
 
-
 https://github.com/user-attachments/assets/068b8ffd-af00-4071-9fbc-684365cbe58c
 
 **Note**: The Unreal Engine versions depicted in this video are for illustration only, and might not represent the current required engine version
@@ -87,6 +86,9 @@ https://github.com/user-attachments/assets/068b8ffd-af00-4071-9fbc-684365cbe58c
 ## Running Open Tournament
 
 If everything has been set up correctly, you can now run Open Tournament by double-clicking on `OpenTournament.uproject` inside of the local Git repository you just created.
+
+https://github.com/user-attachments/assets/22e015e3-8b59-4b1e-8a60-b88ec1a250c8
+
 
 ## Troubleshooting
 
