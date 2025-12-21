@@ -77,4 +77,4 @@ If successful, the Unreal Editor should open, and you will see the Open Tourname
 
 ### Getting Help
 
-If you get stuck, please join our [[Discord Server](https://discord.gg/Rw8evNT)](https://discord.gg/Rw8evNT) and ask in the **#development** channels. Be sure to mention you are attempting to build on **Linux**.
+If you get stuck, please join our [Discord Server](https://discord.gg/Rw8evNT) and ask in one of the troubleshooting channels. Be sure to mention you are attempting to build on **Linux**.
