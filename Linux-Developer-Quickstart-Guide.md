@@ -1,5 +1,3 @@
-
-
 # Linux Developer Quickstart Guide
 
 > **⚠️ Important Notice:**
@@ -10,46 +8,10 @@ Welcome to the **Open Tournament** Linux Developer Guide! This guide is intended
 
 ---
 
-## Prerequisites
-
-Before you begin, ensure you have the following:
-
-* **GitHub Account**: [[Sign up here](https://github.com/)](https://github.com/).
-* **Git Client**: CLI or a GUI like GitKraken/SmartGit.
-* **Unreal Engine 5.5** (Source Build recommended).
-* **IDE**: [[JetBrains Rider](https://www.jetbrains.com/rider/)](https://www.jetbrains.com/rider/) (Highly Recommended) or [[Visual Studio Code](https://code.visualstudio.com/)](https://code.visualstudio.com/).
-* **Compiler/Toolchain**: Clang and standard Linux build tools (Make, CMake, etc.).
-
-### System Requirements
-
-Ensure your Linux distribution (Ubuntu 22.04 LTS or newer recommended) has the necessary dependencies for building Unreal Engine. You can generally install them via terminal:
-
-```bash
-sudo apt-get install build-essential clang-16 lld-16 g++-multilib cmake
-
-```
-
-*(Note: Refer to the [[Unreal Engine Linux Quick Start](https://www.google.com/search?q=https://dev.epicgames.com/documentation/en-us/unreal-engine/linux-development-quick-start-for-unreal-engine)](https://www.google.com/search?q=https://dev.epicgames.com/documentation/en-us/unreal-engine/linux-development-quick-start-for-unreal-engine) for the most up-to-date dependency list).*
-
----
-
-## 1. Unreal Engine Setup
-
 Since the Epic Games Launcher is not natively available on Linux, you will likely need to build the engine from source or download the Linux binaries from the Unreal Engine website if available.
 
-**We currently target Unreal Engine 5.5.**
-
-### Option A: Build from Source (Recommended)
-
-1. Link your GitHub account to your Epic Games account to access the [[UnrealEngine repository](https://www.google.com/search?q=https://github.com/EpicGames/UnrealEngine)](https://www.google.com/search?q=https://github.com/EpicGames/UnrealEngine).
-2. Clone the 5.5 release branch:
-```bash
-git clone --depth 1 -b 5.5 https://github.com/EpicGames/UnrealEngine.git
-cd UnrealEngine
-
-```
-
-
+1. Link your GitHub account to your Epic Games account to access the UnrealEngine repository.
+2. Clone the 5.x release branch
 3. Run the setup scripts:
 ```bash
 ./Setup.sh
@@ -65,20 +27,8 @@ make
 
 ## 2. Get the Open Tournament Code
 
-1. **Fork the Repository**:
-* Go to [[OpenTournament/OpenTournament](https://github.com/OpenTournament/OpenTournament)](https://github.com/OpenTournament/OpenTournament).
-* Click the **Fork** button in the top right.
-
-
-2. **Clone Your Fork**:
-Open your terminal and clone your forked repository.
-```bash
-git clone https://github.com/<YourUsername>/OpenTournament.git
-cd OpenTournament
-
-```
-
-
+1. **Fork the Repository**
+2. **Clone Your Fork**
 3. **Initialize Git LFS**:
 Open Tournament uses Git LFS for assets. Ensure it is pulled correctly:
 ```bash
@@ -112,11 +62,6 @@ make OpenTournamentEditor
 
 ```
 
-
-*Alternatively, if you are using Rider, open the `OpenTournament.uproject` file and build the "OpenTournamentEditor" configuration.*
-
----
-
 ## 4. Running the Editor
 
 Once the build finishes successfully, you can launch the Open Tournament Editor:
@@ -128,16 +73,6 @@ Once the build finishes successfully, you can launch the Open Tournament Editor:
 ```
 
 If successful, the Unreal Editor should open, and you will see the Open Tournament project loaded.
-
----
-
-## Troubleshooting
-
-### Common Issues
-
-* **"Missing Modules"**: If prompted to build missing modules on launch, select **Yes**. If this fails, check your terminal output for compilation errors.
-* **Asset Incompatibility**: Ensure you are on the correct Branch/Engine version. If the main branch is on 5.5, trying to load it with 5.4 will cause errors.
-* **Graphical Glitches**: Linux GPU drivers (especially Nvidia) can sometimes be finicky with Vulkan. Ensure your drivers are up to date.
 
 ### Getting Help
 
