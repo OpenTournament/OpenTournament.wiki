@@ -8,7 +8,9 @@ Welcome to the **Open Tournament** Linux Developer Guide! This guide is intended
 
 ---
 
-Since the Epic Games Launcher is not natively available on Linux, you will likely need to build the engine from source or download the Linux binaries from the Unreal Engine website if available.
+## 1. Build Unreal Engine
+
+Since the Epic Games Launcher is not natively available on Linux, you will likely need to build the engine from source or download the Linux binaries from the Unreal Engine website if available. Ensure that you build / download the correct engine binaries for the given Open Tournament project version.
 
 1. Link your GitHub account to your Epic Games account to access the UnrealEngine repository.
 2. Clone the 5.x release branch
@@ -19,7 +21,6 @@ Since the Epic Games Launcher is not natively available on Linux, you will likel
 make
 
 ```
-
 
 *This process may take significant time (1-4 hours) depending on your hardware.*
 
@@ -58,7 +59,7 @@ Navigate to your Unreal Engine directory and run the `GenerateProjectFiles.sh` s
 Navigate back to the **OpenTournament** root directory. You should now see a `Makefile` (or you can use the one in the Engine folder if using a monolithic workspace).
 Run `make` specifying the Editor target:
 ```bash
-make OpenTournamentEditor
+make OpenTournament
 
 ```
 
@@ -77,7 +78,3 @@ If successful, the Unreal Editor should open, and you will see the Open Tourname
 ### Getting Help
 
 If you get stuck, please join our [[Discord Server](https://discord.gg/Rw8evNT)](https://discord.gg/Rw8evNT) and ask in the **#development** channels. Be sure to mention you are attempting to build on **Linux**.
-
----
-
-**[[Return to Developer Quickstart Guide](https://www.google.com/search?q=/OpenTournament/OpenTournament/wiki/Developer-Quickstart-Guide)](https://www.google.com/search?q=/OpenTournament/OpenTournament/wiki/Developer-Quickstart-Guide)**
