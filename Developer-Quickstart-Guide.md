@@ -97,6 +97,10 @@ If something went wrong at any stage of this process, it's recommended that you 
 
 ## Next Steps
 
+Run the contributor setup script after cloning:
+   - Windows: `.\SetupContributor.ps1`
+   - Linux/macOS/Git Bash: `./SetupContributor.sh`
+
 If everything went successfully, you are now set up to develop content for Open Tournament! Here are some suggestions for how to get started.
 
 - [[Developer Quickstart - Finding Tasking]]
